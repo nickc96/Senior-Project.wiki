@@ -1,0 +1,16 @@
+# Week 1:
+
+Initially, I took some time to try and see if I can access an anime database that we could use as a base for the project. Unfortunately, I didn't find any way to access the database from the popular website called myanimelist. I will try to find a way to access a different anime database next week, but I won't take as long with this because the focus of our project is on the algorithm and not the database. If we cannot access a database, we will just hand input a limited list of anime just to show that it works on that sample size first.
+
+On Thursday, we met with Professor Mitchell, who teaches machine learning, to discuss our project. He asked some interesting questions that helped us clarify what our goal was. The following are a few of the main points and our decisions, if applicable.
+- Do we want our algorithm to be content based (use variables to connect what they watched with what they might like) or collaborative (find a person who watched similar anime and recommend shows from their list that you haven't watched yet)
+     - We decided on content based because collaborative would require a lot of data from users in order to base future suggestions on. In addition, our original though was to use content because we were interested in how different aspects could be used to predict what a person likes.
+- Do we want our focus to be how the algorithm communicates with the UI or on the algorithm itself. This should help determine where we start. Also, if we decide to focus on the UI first, maybe deciding to do a web based UI, we need to keep this in mind when choosing what language to write the algorithm in.
+     - We decided to focus on the algorithm portion because we both agreed that was more interesting. So we decided that we would initially use a text file as input and have our program read from there so that we could focus on writing an algorithm.
+- In general, he suggested to start small and work incrementally upwards. For the algorithm, he suggested that we start with a simple algorithm, like k-nearest neighbors, and then see if other algorithms improve overall performance. He also suggested to focus on writing a program that can read and store data, since that is necessary for the base of all algorithms going forwards.
+
+Finally, we met together on Friday to talk about where we were with the project and where we wanted to go. We also wanted to decide what we wanted to do for next week. In the future, we plan to do these Friday meetings as a kind of wrap up for the week and to plan for the next week. These meetings are also in lieu of meeting Wednesday nights during class time.
+
+For next week, we plan to create the skeleton of our program in Java. I am going to write a program to read in data from a text file and John is going to write code to create an object that stores information like the title and category of the anime. I am also going to try implementing simple machine learning algorithms as we learn about them in class so that I get a better understanding of how they work and how they can be applied to our project.
+
+One of our main blockers right now is that we are both a little rusty when it comes to coding in general. Because of this, we want to take the first few weeks slower and make sure that the code is good before rushing and moving on to writing advanced algorithms.
