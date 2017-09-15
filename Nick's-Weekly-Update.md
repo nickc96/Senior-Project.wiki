@@ -1,4 +1,12 @@
-# Week 1:
+# Week 2 (Week of 9/11):
+
+This week, we split up our part of the code based on what we planned last week. I created the base of the code that read in a text file so that we could access the information to manipulate in the future. For our text file, we just used 4 anime with just a list of their categories. 
+
+Next week, we plan to
+
+So far, there haven't been any major blockers for me. I think that what I did this week helped catch myself up with coding. Uploading the files onto GitHub took me a little while to do, but since I figured that out this week as well, I think that it should be less of an issue going forward.
+
+# Week 1 (Week of 9/4):
 
 Initially, I took some time to try and see if I can access an anime database that we could use as a base for the project. Unfortunately, I didn't find any way to access the database from the popular website called myanimelist. I will try to find a way to access a different anime database next week, but I won't take as long with this because the focus of our project is on the algorithm and not the database. If we cannot access a database, we will just hand input a limited list of anime just to show that it works on that sample size first.
 
