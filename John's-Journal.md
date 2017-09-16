@@ -1,3 +1,11 @@
+September 15th,
+
+This Week: Ended up swamped with work and admittedly couldn't work on the code. Nick and I talked about how to move forward from this.
+
+Next Week: Since I should have much more free time this week, I plan on catching up with my coding assignment from last week.
+
+Blocks: Schoolwork and life in general.
+------------------------------------------------------
 September 8th,
 
 This Week: Met with Nick and Prof. Mitchell to talk about machine learning and strategies for approaching the project. Met again with Nick to outline a plan of attack for the upcoming weeks. Also decided to start with Java for the code, since we are both familiar with it.
