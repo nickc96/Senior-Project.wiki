@@ -2,7 +2,7 @@
 
 This week, we split up our part of the code based on what we planned last week. I created the base of the code that read in a text file so that we could access the information to manipulate in the future. For our text file, we just used 4 anime with just a list of their categories. 
 
-Next week, we plan to
+Next week, we plan to work on mixing up the anime inputted and figuring out how to partition the data into different groups (either training, validation, and testing or just training and testing). This will set us up to actually implement machine learning algorithms afterwards.
 
 So far, there haven't been any major blockers for me. I think that what I did this week helped catch myself up with coding. Uploading the files onto GitHub took me a little while to do, but since I figured that out this week as well, I think that it should be less of an issue going forward.
 
