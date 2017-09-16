@@ -5,6 +5,7 @@ This Week: Ended up swamped with work and admittedly couldn't work on the code. 
 Next Week: Since I should have much more free time this week, I plan on catching up with my coding assignment from last week.
 
 Blocks: Schoolwork and life in general.
+
 ------------------------------------------------------
 September 8th,
 
