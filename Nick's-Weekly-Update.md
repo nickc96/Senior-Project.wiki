@@ -1,3 +1,11 @@
+# Week 3 (Week of 9/18):
+
+After realizing that we needed a method to compare anime Genres since Genres are stored as lists for each anime, I decided to write this method. My strategy was to calculate the intersection of the two lists divided by the union of the two lists. I talked with John and we decided that I do this method and John focuses on randomly inputting the anime. Partitioning will then be as simple as splitting up the anime list to use the first 60% as training and the last 40% as testing.
+
+For next week, we have the basics covered, so we are going to try to implement the algorithm itself starting with K-nearest neighbors. We will also add another 6 anime to the database so that we have an even 10 to work with for the sake of partitioning.
+
+There are no real blockers for me right now. I have not run into any issues with pushing and pulling files from Github. If anything, I feel like the code that I wrote is not efficient, but since it works, I think it is fine for now. If we have time later, we can clean it up.
+
 # Week 2 (Week of 9/11):
 
 This week, we split up our part of the code based on what we planned last week. I created the base of the code that read in a text file so that we could access the information to manipulate in the future. For our text file, we just used 4 anime with just a list of their categories. 
