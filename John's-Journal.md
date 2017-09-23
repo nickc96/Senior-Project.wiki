@@ -5,6 +5,7 @@ This Week: Nick implemented code to compare the genres of different Anime object
 Next Week: Our goal is to get a basic algorithm working and to expand our data set.
 
 Blocks: Life in general. This week for me the biggest thing was creating Jeopardy boards for Anime Club Jeopardy that was earlier this evening.
+
 ---------------------------------------------------
 September 15th,
 
