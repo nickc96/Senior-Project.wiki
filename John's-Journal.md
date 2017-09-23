@@ -1,3 +1,11 @@
+September 22nd,
+
+This Week: Nick implemented code to compare the genres of different Anime objects while I created a method to randomly order all our Anime objects.
+
+Next Week: Our goal is to get a basic algorithm working and to expand our data set.
+
+Blocks: Life in general. This week for me the biggest thing was creating Jeopardy boards for Anime Club Jeopardy that was earlier this evening.
+---------------------------------------------------
 September 15th,
 
 This Week: Ended up swamped with work and admittedly couldn't work on the code. Nick and I talked about how to move forward from this.
