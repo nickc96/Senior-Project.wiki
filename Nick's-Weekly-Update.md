@@ -1,3 +1,11 @@
+# Week 4 (Week of 9/25):
+
+This week was our presentation for Sprint 1, so we didn't do as much work since we were preparing for that. We mainly decided to update our anime list with more variables and more shows so that we can test algorithms better in the future.
+
+For next week, I will work on the algorithms, hopefully trying out K-nearest neighbor. After some discussion, John mentioned that he could try web crawling to try and access an anime database. This is a pretty big change of direction for our project, but we figured it would make sense because currently I am in a class that teaches machine learning algorithms and John is in a class for information retrieval, so splitting up the work this way would help focus on our strengths.
+
+My main blocker this week was a lack of time. Midterms are coming up and I've had a lot of busy nights, but hopefully this will get better and I can catch up more after break.
+
 # Week 3 (Week of 9/18):
 
 After realizing that we needed a method to compare anime Genres since Genres are stored as lists for each anime, I decided to write this method. My strategy was to calculate the intersection of the two lists divided by the union of the two lists. I talked with John and we decided that I do this method and John focuses on randomly inputting the anime. Partitioning will then be as simple as splitting up the anime list to use the first 60% as training and the last 40% as testing.
