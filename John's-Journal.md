@@ -1,3 +1,12 @@
+September 29th,
+
+This Week: We prepared for the presentation on Wednesday and Nick added some more anime to our database. I contacted my Information Retrieval professor about using web crawling to obtain our data for this project and to count that as my project for that course as well. I received approval to do this.
+
+Next Week: I will try to start researching web crawling and focus on implementing that into our project.
+
+Blocks: No major blocks this week, although predict that next week will be tough because of midterms and papers.
+
+---------------------------------------------------
 September 22nd,
 
 This Week: Nick implemented code to compare the genres of different Anime objects while I created a method to randomly order all our Anime objects.
