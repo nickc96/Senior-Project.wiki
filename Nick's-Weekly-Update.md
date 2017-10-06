@@ -1,3 +1,11 @@
+# Week 5 (Week of 10/2):
+
+This week, I was very busy with midterms and interviews, so I couldn't do any work on the project.
+
+Next week, I plan to start working on an algorithm. Since it is break, however, I might only get to start on the algorithm and I don't know if I'll actually be able to finish it.
+
+My main blocker this week was work outside of the senior project that took priority. This will be cleared up next week and most of the weeks after that.
+
 # Week 4 (Week of 9/25):
 
 This week was our presentation for Sprint 1, so we didn't do as much work since we were preparing for that. We mainly decided to update our anime list with more variables and more shows so that we can test algorithms better in the future.
