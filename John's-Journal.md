@@ -1,3 +1,12 @@
+October 6th,
+
+This Week: Couldn't make much progress at all this week because of midterms and papers and stuff.
+
+Next Week: Plan on actually breaking ground with the we crawling aspect of the project.
+
+Blocks: This week was hell week.
+
+--------------------------------------------------
 September 29th,
 
 This Week: We prepared for the presentation on Wednesday and Nick added some more anime to our database. I contacted my Information Retrieval professor about using web crawling to obtain our data for this project and to count that as my project for that course as well. I received approval to do this.
