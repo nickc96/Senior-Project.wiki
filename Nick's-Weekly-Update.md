@@ -1,3 +1,11 @@
+# Week 6 (Week of 10/16):
+
+This week, I was able to complete the K-nearest neighbor algorithm and got it to work. This also involved creating new methods relating to the algorithm such as a distance method.
+
+Next week, I will try another algorithm, but I'm not sure which one yet. K-nearest neighbor was a relatively easy algorithm to make, though, so I might only be able to start the next algorithm and might not be able to finish it in a week.
+
+My main blocker this week was that I had 2 midterms, but they weren't too time consuming so it wasn't too bad.
+
 # Week 5 (Week of 10/2):
 
 This week, I was very busy with midterms and interviews, so I couldn't do any work on the project.
