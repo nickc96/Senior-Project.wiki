@@ -1,3 +1,12 @@
+October 22nd,
+
+This Week: Started researching web crawling.
+
+Next Week: Meet with my Information Retrieval professor to get some more specific guidance on web crawling.
+
+Blocks: I found that I need to know more of the specifics of web crawling before I can start to make progress on my own.
+
+--------------------------------------------------
 October 6th,
 
 This Week: Couldn't make much progress at all this week because of midterms and papers and stuff.
