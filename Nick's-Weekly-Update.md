@@ -1,3 +1,11 @@
+# Week 7 (Week of 10/23):
+
+This week, I started working on the K-means algorithm. I was not able to finish, but I made some related methods for summarizing all the genres and studios in the database and I fixed some of the methods like the union and intersection methods.
+
+Next week, I will not be able to do much because I have a case competition for one of my classes that takes all of Wednesday through Saturday. The only things that I might be able to do is prep for sprint 2.
+
+The only real blocker that I had was deciding what algorithm to work on. I was going to do Naive Bayes but the training data (a list of anime watched already) would be lacking for the database size.
+
 # Week 6 (Week of 10/16):
 
 This week, I was able to complete the K-nearest neighbor algorithm and got it to work. This also involved creating new methods relating to the algorithm such as a distance method.
