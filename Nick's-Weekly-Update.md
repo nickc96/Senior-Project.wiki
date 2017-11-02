@@ -1,3 +1,11 @@
+# Week 8 (Week of 10/30):
+
+As I mentioned last week, I wasn't able to do any work for the project besides preparing for the sprint 2 review. I have a case competition going on for one of my classes that will take up all my time for the few days that I have to work on it.
+
+Next week, I will continue working on the k-means algorithm which I started in week 7. I discussed with John and he mentioned that he will probably be able to finish the database information retrieval by the end of this week. I will also probably have to make a sample list of anime that someone could potentially watch to use as training data for future algorithm testing. In addition, I made plans to meet with Professor Mitchell again on Monday to ask about some questions that I have.
+
+My main blocker this week is the case competition and the fact that I needed some time to discuss and prepare for the sprint 2 review.
+
 # Week 7 (Week of 10/23):
 
 This week, I started working on the K-means algorithm. I was not able to finish, but I made some related methods for summarizing all the genres and studios in the database and I fixed some of the methods like the union and intersection methods.
