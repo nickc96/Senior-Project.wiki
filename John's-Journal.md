@@ -1,3 +1,12 @@
+November 4th,
+
+This Week: Got my web crawler up and running. It now pulls all the relevant information we need and outputs it to a text file that our algorithm can read in.
+
+Next Week: Will work on fixing the bug described below. Once that and any other bugs I encounter are dealt with, I will let the program run on my computer and produce our master database.
+
+Blocks: Encountered a bug while trying to do the master run to set up the database where python did not seem to like the URL of some website (probably a show title with weird characters in it). Have to figure out how to fix that.
+-------------------------------------------------
+
 October 27th,
 
 This Week: Met with my Information Retrieval professor and figured out how to get pages from MyAnimeList using Python.
