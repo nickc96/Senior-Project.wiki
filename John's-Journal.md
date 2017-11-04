@@ -14,8 +14,8 @@ This Week: Met with my Information Retrieval professor and figured out how to ge
 Next Week: I will try and figure out how to extract all or at least some of the information we need for our algorithm by the sprint review this Wednesday, but either way, I'd like to be able to get all the needed information exported to a text file by next Friday if possible.
 
 Blocks: This week the biggest block was waiting until Friday to talk to my professor about web crawling. 
---------------------------------------------------
 
+--------------------------------------------------
 October 22nd,
 
 This Week: Started researching web crawling.
