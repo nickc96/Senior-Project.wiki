@@ -1,3 +1,12 @@
+November 10th,
+
+This Week: Updated the web crawler to fix new errors that popped up. Finally have a pretty good method for dealing with special characters in anime titles.
+
+Next Week: I will begin working on a basic UI that will allow users to search the anime database and make a list of shows they have seen which will be used to generate the list of recommendations.
+
+Blocks: Every time I think the web crawler is totally finished and error-free it turns out not to be and I have to adjust it. Also, encoding special characters has given me several headaches.
+
+-----------------------------------------------
 November 4th,
 
 This Week: Got my web crawler up and running. It now pulls all the relevant information we need and outputs it to a text file that our algorithm can read in.
