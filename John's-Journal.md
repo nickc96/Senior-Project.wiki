@@ -1,3 +1,12 @@
+November 17th,
+
+This Week: Started work on the shell that will allow users to search the database for anime and then get suggestions based on their searches.
+
+Next Week: Combine the shell with Nick's program.
+
+Blocks: I had a lot of stuff to do this week and couldn't do a lot of work on the shell this week.
+
+----------------------------------------------
 November 10th,
 
 This Week: Updated the web crawler to fix new errors that popped up. Finally have a pretty good method for dealing with special characters in anime titles.
