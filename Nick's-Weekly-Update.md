@@ -1,3 +1,11 @@
+# Week 10 (Week of 11/13):
+
+This week, I worked on making sure the algorithm allows multiple shows as inputs and also outputs the top few shows. As of right now, however, I'm still trying to work on getting the top few shows to output and I'm getting some errors there. I also went back to fix up some previous code that I wrote.
+
+The next steps are to finish up work on the algorithm and to fix all the bugs that are currently in the code. John is also working on the GUI and finishing the database right now, so we hope to have those finished soon as well.
+
+I didn't have any real blockers this week, but a lot of time was spent on fixing bugs that were created when I tried to add other features. 
+
 # Week 9 (Week of 11/6):
 
 I met with Professor Mitchell on Monday. One thing that I realized was that if I had time, it would be better to work on a bunch of algorithms before perfecting one, but since I'm low on time, I've decided to work on the k-nearest neighbors algorithm since it works and I'll try to perfect that one by weighing each attribute. This week, I also worked in the new attributes rating and type so that it works with the database that John has been working on. Finally, I set up a file that reads in the user input.
