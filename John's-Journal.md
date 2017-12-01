@@ -1,3 +1,12 @@
+December 1st,
+
+This Week: Put finishing touches on program, including polishing up the UI, adding to the database (it now has over 9500 anime!), and implementing a way for users to include a rating for anime they have seen in order to improve the algorithm.
+
+Next Week: Finish polishing up our code and prepare for the presentation.
+
+Blocks: Nothing major on the coding front. I did have a bunch of work for other classes that made working on this difficult at times though.
+
+-----------------------------------------------
 November 17th,
 
 This Week: Started work on the shell that will allow users to search the database for anime and then get suggestions based on their searches.
