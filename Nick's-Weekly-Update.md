@@ -1,3 +1,11 @@
+# Week 11 (Week of 11/27):
+
+This week, I worked on fixing up the algorithm for the sprint 3 review by making sure it worked with a list of inputs and making sure it worked for outputting more than the top 1. In addition, I worked on allowing the user to rate anime on their list as they search. I also worked on the logo for the final presentation. Finally, John and I met to work on the poster for a bit.
+
+Next week, the plan is to have an AMAZING presentation.
+
+There were no real blockers this week.
+
 # Week 10 (Week of 11/13):
 
 This week, I worked on making sure the algorithm allows multiple shows as inputs and also outputs the top few shows. As of right now, however, I'm still trying to work on getting the top few shows to output and I'm getting some errors there. I also went back to fix up some previous code that I wrote.
